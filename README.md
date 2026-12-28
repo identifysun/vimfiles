@@ -80,7 +80,7 @@ After running the script, open Vim and execute `:PluginInstall` to install plugi
 | `vimrc`              | `~/.vimrc`                    |
 | `gvimrc`             | `~/.gvimrc`                   |
 | `tmux.conf.local`    | `~/.tmux.conf.local`          |
-| `ghostty.config`     | `~/.config/ghostty/config`    |
+| `config.ghostty`     | `~/.config/ghostty/config.ghostty` |
 
 The script is idempotent — safe to run multiple times. Existing files are backed up to `*.bak` before being replaced.
 

@@ -56,7 +56,7 @@ link_file "$DOTFILES_DIR/tmux.conf.local" "$HOME/.tmux.conf.local"
 # ── Ghostty ──────────────────────────────────────────────────────────────────
 info "Setting up Ghostty..."
 mkdir -p "$HOME/.config/ghostty"
-link_file "$DOTFILES_DIR/ghostty.config" "$HOME/.config/ghostty/config"
+link_file "$DOTFILES_DIR/config.ghostty" "$HOME/.config/ghostty/config.ghostty"
 
 # ── Done ─────────────────────────────────────────────────────────────────────
 echo ""
